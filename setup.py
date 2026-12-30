@@ -14,7 +14,7 @@ setup(
     author='Allen B. Downey',
     author_email='downey@allendowney.com',
     packages=['thinkstats2', 'thinkplot'],
-    url='http://github.com/AllenDowney/ThinkBayes2',
+    url='https://github.com/AllenDowney/ThinkBayes2',
     license='LICENSE.txt',
     description='Supporting code for the book Think Stats 2e.',
     long_description=readme(),

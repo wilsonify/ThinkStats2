@@ -205,7 +205,7 @@ def PivotTables(live):
 
     live: DataFrame of live births
     """
-    table = pandas.pivot_table(live, rows='isfirst',
+    table = pandas.pivot_table(live, index='isfirst',
                                values=['totalwgt_lb', 'agepreg'])
     print(table)
 

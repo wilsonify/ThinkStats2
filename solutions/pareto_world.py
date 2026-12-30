@@ -104,21 +104,6 @@ def main():
     print(len(counter))
     return
 
-    pmf = thinkstats2.Pmf(counter)
-    print('mean', pmf.Mean())
-    for x, prob in pmf.Largest(10):
-        print(x)
-
-    cdf = thinkstats2.Cdf(pmf)
-    thinkplot.Cdf(cdf, complement=True)
-    thinkplot.Show(xscale='log',
-                   yscale='log')
-    return
-
-    MakeFigure()
-    MakeParetoCdf()
-    print(TallestPareto(iters=2))
-
 
 if __name__ == "__main__":
     main()

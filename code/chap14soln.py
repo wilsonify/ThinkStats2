@@ -142,11 +142,6 @@ def main():
     TestIntervention()
     return
 
-    live, firsts, others = first.MakeFrames()
-    PlotAdultWeights(live)
-
-    PlotPregLengths(live, firsts, others)
-
 
 if __name__ == '__main__':
     main()

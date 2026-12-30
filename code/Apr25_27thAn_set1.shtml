@@ -1,4 +1,5 @@
-<HTML>
+<!DOCTYPE html>
+<HTML lang="en">
 <HEAD>
 <TITLE>Cool Running :: 27th Anniversary Edition James Joyce Ramble 10K Race Results</TITLE>
 <META name="description" content="Complete 2010 race results for 27th Anniversary Edition James Joyce Ramble 10K provided by Cool Running, the complete online resource for runners">
@@ -19,10 +20,10 @@
 	<area shape="rect" coords="69,4,177,25" href="/engine/1/index.shtml" title="Races/Results: Find upcoming races and past results" alt="Races/Results: Find upcoming races and past results" >
 	<area shape="rect" coords="0,4,59,25" href="/" title="Home: The Cool Running homepage" alt="Home: The Cool Running homepage" >
 </map>
-<TABLE border="0" cellspacing="0" cellpadding="0" align="center" class="margin5">
+<table role="presentation" border="0" cellspacing="0" cellpadding="0" align="center" class="margin5">
   <TR> 
 	<TD align="left"> 
-	<table width="750" border="0" cellspacing="0" cellpadding="0">
+	<table role="presentation" width="750" border="0" cellspacing="0" cellpadding="0">
 	  
 	  <tr><td colspan="2" align="center">
 	  
@@ -51,14 +52,14 @@
   </TR>
   <TR> 
 	<TD align="left"> 
-	  <TABLE border="0" cellspacing="0" cellpadding="0">
+	  <table role="presentation" border="0" cellspacing="0" cellpadding="0">
 		<TR> 
 		  <TD width="141" align="left" valign="top" bgcolor="#CCCCCC" class="heavyLeft"> 
-			<TABLE width="141" border="0" cellspacing="0" cellpadding="0">
+			<table role="presentation" width="141" border="0" cellspacing="0" cellpadding="0">
 			  <TR> 
 				<TD colspan="2" bgcolor="#FFFFCC" valign="top" align="left" class="grayLeft"> 
 				  <IMG src="/templatepix/events_subsection_label2.gif" width="141" height="85" alt="events"> 
-				  <TABLE border="0" cellpadding="5" width="139" cellspacing="0" align="center">
+				  <table role="presentation" border="0" cellpadding="5" width="139" cellspacing="0" align="center">
 					<TR> 
 					  <TD><A href="/engine/1/1_31/index.shtml" class="navigation">Massachusetts Event Spotlights</A></TD>
 					</TR>
@@ -104,7 +105,7 @@
 			</TABLE>
 		  </TD>
 		  <TD align="left" valign="top" class="grayLeft"> 
-			<TABLE border="0" cellspacing="0" cellpadding="0" width=433>
+			<table role="presentation" border="0" cellspacing="0" cellpadding="0" width=433>
 			  <TR> 
 				<TD align="left" valign="top" bgcolor="#003399"> 
 				  <P class="breadcrumbText">&gt; <A href="/index.shtml" class="breadcrumbs">home</A> 
@@ -115,7 +116,7 @@
 			  </TR>
 			  <TR> 
 				<TD align="left" valign="top">
-				  <TABLE border="0" cellspacing="0" cellpadding="0" width="100%">
+				  <table role="presentation" border="0" cellspacing="0" cellpadding="0" width="100%">
 					<TR>
 					  <TD align="left"><IMG src="/templatepix/results_topleft.gif" width="17" height="17" alt=""></TD>
 					  <TD><IMG src="/templatepix/spacer.gif" width="305" height="1"></TD>
@@ -134,12 +135,12 @@
 
 <body bgcolor="#FFFFFF">
 <P><br>
-<table border="0" width="64%" cellpadding="8" height="370">
+<table role="presentation" border="0" width="64%" cellpadding="8" height="370">
   <tr> 
     <td height="122" width="49%"><img src="http://www.coolrunning.com/timeco/granite.gif" width="318" height="141"></td>
-    <td height="122" width="51%"><font face="Verdana, Arial, Helvetica, sans-serif">Computerized 
+    <td height="122" width="51%"><span style="font-family: Verdana, Arial, Helvetica, sans-serif">Computerized 
       Timing and Scoring By: <a href="http://www.gsrs.com"> <br>
-      GRANITE STATE RACE SERVICES</a>, Newport, NH (603) 863-2537</font></td>
+      GRANITE STATE RACE SERVICES</a>, Newport, NH (603) 863-2537</span></td>
   </tr>
   <tr> 
     <td height="52" width="49%"><img src="http://www.coolrunning.com/timeco/CT%20animated.gif" width="400" height="222"><br>
@@ -2167,7 +2168,7 @@ Place Div/Tot  Div   Guntime Nettime  Pace  Name                   Ag S Race# Ci
 		    <BR>
 		  </TD>
 		  <TD width="171" class="grayLeft" align="center" valign="top" bgcolor="#CCCCCC">	
-			  <TABLE width="171" border="0" cellspacing="0" cellpadding="5" bgcolor="#003399">
+			  <table role="presentation" width="171" border="0" cellspacing="0" cellpadding="5" bgcolor="#003399">
 				<TR> 
 				  <td align="center">  </td>
 				</TR>
@@ -2213,7 +2214,7 @@ function MM_swapImage() { //v3.0
 }
 //-->
 </script>
-<body onLoad="MM_preloadImages('http://www.coolrunning.com/templatepix/button-active_f2.jpg','http://www.coolrunning.com/templatepix/help-round_f2.jpg','http://www.coolrunning.com/templatepix/button-postevent_f2.jpg','http://www.coolrunning.com/templatepix/button-submitresults_f2.jpg','http://www.coolrunning.com/templatepix/button-advertise_f2.jpg')">  <table width="155" border="0" bgcolor="#003399">
+<body onLoad="MM_preloadImages('http://www.coolrunning.com/templatepix/button-active_f2.jpg','http://www.coolrunning.com/templatepix/help-round_f2.jpg','http://www.coolrunning.com/templatepix/button-postevent_f2.jpg','http://www.coolrunning.com/templatepix/button-submitresults_f2.jpg','http://www.coolrunning.com/templatepix/button-advertise_f2.jpg')">  <table role="presentation" width="155" border="0" bgcolor="#003399">
     <tr>
       <td><div align="left"><a href="http://www.active.com/running" target="_blank" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('My ACTIVE','','http://www.coolrunning.com/templatepix/button-active_f2.jpg',1)"><img src="http://www.coolrunning.com/templatepix/button-active.jpg" alt="My ACTIVE" name="My ACTIVE" width="80" height="20" border="0" id="My ACTIVE" /></a></div></td>
       <td><div align="right"><a href="http://www.coolrunning.com/engine/5/5_3/index.shtml" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Help','','http://www.coolrunning.com/templatepix/button-help_f2.jpg',1)"><img src="http://www.coolrunning.com/templatepix/button-help.jpg" alt="Help" name="Help" width="45" height="20" border="0" id="Help" /></a></div></td></tr>
@@ -2244,7 +2245,7 @@ function MM_swapImage() { //v3.0
 }
 //-->
           </script>
-<body onLoad="MM_preloadImages('http://www.coolrunning.com/templatepix/postevent-round-green_f2.jpg','http://www.coolrunning.com/templatepix/button-traininglog_f2.gif','http://www.coolrunning.com/templatepix/button-forums_f2.gif','http://www.coolrunning.com/templatepix/button-submitresults_f2.jpg','http://www.coolrunning.com/templatepix/advertise-round-green_f2.jpg')"><table width="155" cellpadding="0" cellspacing="3" bordercolor="FFFFFF" bgcolor="#003399" frame="box" class="curvedtableborder">
+<body onLoad="MM_preloadImages('http://www.coolrunning.com/templatepix/postevent-round-green_f2.jpg','http://www.coolrunning.com/templatepix/button-traininglog_f2.gif','http://www.coolrunning.com/templatepix/button-forums_f2.gif','http://www.coolrunning.com/templatepix/button-submitresults_f2.jpg','http://www.coolrunning.com/templatepix/advertise-round-green_f2.jpg')"><table role="presentation" width="155" cellpadding="0" cellspacing="3" bordercolor="FFFFFF" bgcolor="#003399" frame="box" class="curvedtableborder">
           <tr>
             <td height="25"><div align="center"><img src="http://www.coolrunning.com/templatepix/racedirectors-toprightnav-title.jpg" width="140" height="20" /></div></td>
           </tr>
@@ -2259,7 +2260,7 @@ function MM_swapImage() { //v3.0
           </tr>
 </table>
 </br>
-<table width="155" cellpadding="0" cellspacing="3" bordercolor="FFFFFF" bgcolor="#003399" frame="box" class="curvedtableborder">
+<table role="presentation" width="155" cellpadding="0" cellspacing="3" bordercolor="FFFFFF" bgcolor="#003399" frame="box" class="curvedtableborder">
 <tr>
             <td height="25"><div align="center"><img src="http://www.coolrunning.com/templatepix/runners-toprightnav-title.jpg" width="105" height="20" /></div></td>
           </tr>

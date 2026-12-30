@@ -149,9 +149,6 @@ def main(script):
     Correlations(df)
     return
 
-    MakeFigures(df)
-    BinnedPercentiles(df)
-    
 
 if __name__ == '__main__':
     main(*sys.argv)

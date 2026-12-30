@@ -9,7 +9,7 @@ ARG home="/home/${user}"
 
 USER root
 RUN useradd ${user} -d ${home} -s /usr/bin/bash -u ${uid} -m
-RUN apt-get install -y hevea && rm -rf /var/lib/apt/lists/*
+RUN apt-get install -y --no-install-recommends hevea && rm -rf /var/lib/apt/lists/*
 
 USER ${uid}
 VOLUME ${home}
