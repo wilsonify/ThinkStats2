@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     steps:
       - name: Checkout
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -29,7 +29,7 @@ jobs:
       - name: Install book toolchain
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends make texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-science texlive-fonts-recommended hevea ghostscript imagemagick
+          sudo apt-get install -y --no-install-recommends make texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-science texlive-fonts-recommended hevea=2.35-1build1 ghostscript=9.55.0~dfsg1-0ubuntu5.15 imagemagick
 
       - name: Build book
         run: make build
@@ -46,7 +46,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     needs: build
     permissions:
       pages: write

@@ -23,7 +23,9 @@ hevea:
 	hacha thinkstats2.html
 	cp up.png next.png back.png html
 	cat custom.css >> thinkstats2.css
-	mv index.html thinkstats2.css thinkstats2*.html thinkstats2*.png *motif.gif html
+	@for f in index.html thinkstats2.css thinkstats2*.html thinkstats2*.png thinkstats2*motif.gif; do \
+		if [ -e "$$f" ]; then mv "$$f" html; fi; \
+	done
 
 DEST = /home/downey/public_html/greent/thinkstats2
 
